@@ -1,8 +1,18 @@
 # 万能视频下载器
 
-Windows 10 / 11 x64 桌面应用。复制一条视频链接或整段分享文字，点击 **粘贴并下载**，即可从网站返回的格式中选择画质。一次粘贴多条链接时，程序会去重并分别建立任务。
+## [下载 Windows 安装包（.exe，约 89 MiB）](https://github.com/sixpenny6/video-downloader/releases/download/v1.8.1-links/Video-Downloader-1.8.1-links-Setup-x64.exe)
 
-本仓库提供 **1.8.1-links 分享链接版** 的 Python 源码、测试和 Windows 打包脚本。它基于 1.8.1 独立整理，不含微信视频号抓取、证书安装和解密功能，也不附带预编译程序。请仅保存自己有权下载的内容，并遵守网站条款。
+**1.8.1-links 分享链接版** · Windows 10 / 11 64 位 · 已包含 FFmpeg，无需另装 Python。
+
+下载后双击安装。打开软件，复制视频分享链接，点击 **粘贴并下载**。
+
+[使用说明](使用说明.md) · [全部版本](https://github.com/sixpenny6/video-downloader/releases) · [SHA-256 校验文件](https://github.com/sixpenny6/video-downloader/releases/download/v1.8.1-links/video-SHA256SUMS.txt)
+
+## 软件简介
+
+可以直接粘贴整段分享文字，程序会提取链接、去重并分别建立任务。下载前可以从网站返回的格式中选择画质。
+
+本仓库提供 **1.8.1-links 分享链接版** 的 Python 源码、测试和 Windows 打包脚本。它基于 1.8.1 独立整理，不含微信视频号抓取、证书安装和解密功能。请仅保存自己有权下载的内容，并遵守网站条款。
 
 ## 功能
 
@@ -11,7 +21,7 @@ Windows 10 / 11 x64 桌面应用。复制一条视频链接或整段分享文字
 - 可选账号登录、剪贴板监听、并发任务数和浅色或深色界面。
 - 使用 [FFmpeg](https://ffmpeg.org/) 合并音视频、导出 MP3 或进行播放兼容转换。
 
-操作步骤见[使用说明](使用说明.md)。GitHub 的 **Download ZIP** 下载的是源码，解压后请按下文运行。
+GitHub 的 **Code → Download ZIP** 提供源码。直接安装请用页面顶部的 `.exe` 链接。
 
 ## 从源码启动
 
